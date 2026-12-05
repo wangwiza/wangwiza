@@ -1,5 +1,5 @@
-### I'm William, a full-time Software Engineering student @ McGill 💻📚 
-#### Looking for a Fall 2026/Winter 2027 New Grad 💼
+### I'm William, a recent Software Engineering graduate from McGill 💻📚 
+#### Looking for a 2027 New Grad Role 💼
 
 Work experience:<br>
 
@@ -11,5 +11,5 @@ Software Engineer Intern - Healthcare Tooling @ [CIUSSS NIM](https://www.ciusssn
 Software Engineer Intern - Webmaster @ [McGill Chinese Student Society](https://mcss.ca/);<br>
 
 - ⚙️ I use the most: `.py`, `.java`, `.cpp`, `.go`, `.rs`, `.ts`, `.dockerfile`,
-- 🌍 Currently learning C++
+- 🌍 Currently learning Rust
 - 💬 `ping` me about **Distributed Systems**, **Computer Vision**, **Operating Systems**, **Concurrent Programming**, **AI/ML**
